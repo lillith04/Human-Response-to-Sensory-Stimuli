@@ -4,7 +4,7 @@ Project period 3, 2027 | Maastricht Science Programme
 
 ## Project Overview
 
-This repository contains Python based experiments and computational tools for investigating human perception and responses to sensory stimuli.
+This repository contains Python based experiments for investigating human perception and responses to sensory stimuli.
 The repository serves as a shared workspace.
 
 
