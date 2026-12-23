@@ -7,6 +7,20 @@ Project period 3, 2027 | Maastricht Science Programme
 This repository contains Python based experiments and computational tools for investigating human perception and responses to sensory stimuli.
 The repository serves as a shared workspace.
 
+
+## Repository Structure
+
+- [experiments/](experiments/) - Experimental notebooks
+- [analysis/](analysis/) - Statistical analysis and visualisation
+
+## Project Status
+
+Under development.
+
+
+
+
+
 ## Experiments
 
 ### 01 — Numerosity Discrimination
@@ -26,15 +40,4 @@ This experiment investigates the ability to distinguish between different quanti
 6. Complete the experiment and download the results.
 
 No local Python installation required!
-
-
-
-## Repository Structure
-
-- [experiments/](experiments/) - Experimental notebooks
-- [analysis/](analysis/) - Statistical analysis and visualisation
-
-## Project Status
-
-Under development.
 
