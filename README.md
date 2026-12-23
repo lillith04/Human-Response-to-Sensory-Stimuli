@@ -19,8 +19,8 @@ This experiment investigates the ability to distinguish between different quanti
 
 ## Repository Structure
 
-- [experiments/](experiments/) — Experimental notebooks
-- [analysis/](analysis/) — Statistical analysis and visualisation
+- [experiments/](experiments/) - Experimental notebooks
+- [analysis/](analysis/) - Statistical analysis and visualisation
 
 
 ## Using the prelimenary Numerosity Prototype
