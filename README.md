@@ -1,6 +1,6 @@
 # Human Response to Sensory Stimuli
 
-Research project | Maastricht Science Programme
+Project period 3 2027 | Maastricht Science Programme
 
 ## Project Overview
 
