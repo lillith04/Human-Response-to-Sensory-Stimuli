@@ -16,14 +16,7 @@ This experiment investigates the ability to distinguish between different quanti
 
 **Status:** Preliminary prototype - experimental parameters need to be revised
 
-
-## Repository Structure
-
-- [experiments/](experiments/) - Experimental notebooks
-- [analysis/](analysis/) - Statistical analysis and visualisation
-
-
-## Using the prelimenary Numerosity Prototype
+### Using the prelimenary Numerosity Prototype
 
 1. Select the experiment you wish to run.
 2. Click "Open in Colab".
@@ -33,8 +26,15 @@ This experiment investigates the ability to distinguish between different quanti
 6. Complete the experiment and download the results.
 
 No local Python installation required!
-### Data Management
+####Data Management
 Do not upload participant data to this repository!!!
+
+
+
+## Repository Structure
+
+- [experiments/](experiments/) - Experimental notebooks
+- [analysis/](analysis/) - Statistical analysis and visualisation
 
 ## Project Status
 
