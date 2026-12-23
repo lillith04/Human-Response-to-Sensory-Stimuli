@@ -26,8 +26,6 @@ This experiment investigates the ability to distinguish between different quanti
 6. Complete the experiment and download the results.
 
 No local Python installation required!
-####Data Management
-Do not upload participant data to this repository!!!
 
 
 
